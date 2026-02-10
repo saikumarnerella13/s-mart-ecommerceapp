@@ -1,3 +1,20 @@
+# Project Overview
+
+The **MERN E-commerce App** is a premium, full-stack web application built to provide a modern and efficient online shopping experience. Designed with a sleek, high-end black-and-white aesthetic, the platform focuses on accessibility, performance, and user-centric features for both buyers and administrators.
+
+## Core Purpose
+
+The application serves as a comprehensive portal for e-commerce, allowing users to browse products, manage their accounts, and complete secure purchases through a refined checkout process.
+
+## Key Project Features
+
+- **Dynamic Product Grid**: A responsive and polished display of items with uniform layouts.
+- **Secure Authentication**: Integrated Login and Registration flows for user management.
+- **Full CRUD Support**: Complete functionality to Add, View, and Edit products via a dedicated backend.
+- **Premium UI/UX**: Built with Bootstrap and custom CSS to ensure a professional, responsive design across all devices.
+
+---
+
 # Documenting Changes - MERN E-commerce App
 
 This document summarizes the key modifications and enhancements made to the MERN e-commerce application after its initial import/creation.
