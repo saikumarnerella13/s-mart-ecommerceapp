@@ -1,0 +1,206 @@
+/* Modern Black, White, and Light Grey Theme */
+:root {
+  --primary-color: #000000;
+  --secondary-color: #333333;
+  --accent-color: #555555;
+  --background-bg: #f4f6f8; 
+  --card-bg: #ffffff;
+  --text-primary: #212529;
+  --text-secondary: #6c757d;
+  --border-color: #dee2e6;
+  --shadow-color: rgba(0, 0, 0, 0.05);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--background-bg);
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+
+/* App Layout for Sticky Footer */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: var(--background-bg);
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Auth Pages (Login/Register) & Forms */
+#register-container,
+#form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  background-color: var(--background-bg);
+  min-height: 85vh;
+}
+
+/* Shared Card Styling for Forms */
+#register-container fieldset,
+#register-container form, 
+#form-container form,
+.card-style {
+  background-color: var(--card-bg);
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px var(--shadow-color);
+  width: 100%;
+  max-width: 500px; 
+  border: 1px solid var(--border-color);
+}
+
+/* Labels */
+label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--secondary-color);
+  margin-bottom: 8px;
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Required field asterisk */
+label::after {
+  content: " *";
+  color: red; 
+}
+
+/* Inputs */
+input,
+select,
+textarea,
+.form-control {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  background-color: #f8f9fa; 
+  color: var(--text-primary);
+  font-size: 16px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus,
+.form-control:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--primary-color);
+  margin-bottom: 20px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+/* Specific Page Headings */
+#register-container h1,
+#form-container h1 {
+  text-align: center;
+  font-size: 28px;
+  border-bottom: 2px solid var(--background-bg);
+  padding-bottom: 15px;
+  margin-bottom: 30px;
+  font-style: normal; 
+}
+
+/* Buttons */
+button,
+.btn-primary {
+  padding: 12px 24px;
+  background-color: var(--primary-color);
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  width: 100%;  
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+button:hover,
+.btn-primary:hover {
+  background-color: var(--secondary-color);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+button:active,
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+button[type="reset"],
+.btn-secondary {
+  background-color: transparent;
+  color: var(--text-secondary);
+  border: 1px solid var(--border-color);
+  margin-top: 10px;
+}
+
+button[type="reset"]:hover,
+.btn-secondary:hover {
+  background-color: var(--background-bg);
+  color: var(--primary-color);
+  box-shadow: none;
+}
+
+/* Home Page Specifics */
+#carouselImage img {
+  width: 100%;
+  height:400px;
+  object-fit: cover;
+  object-position: center; 
+  box-shadow: 0 4px 5px rgba(0,0,0,0.1); 
+}
+
+#carouselImage img:hover {
+  transform: scale(1.02); 
+  transition: transform 0.5s ease;
+}
+
+.image-container {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 40px;
+  border-radius: 0; 
+  color: var(--primary-color);
+  backdrop-filter: blur(500px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+/* Utilities */
+.text-muted {
+  color: var(--text-secondary) !important;
+}
+
+.shadow-lg {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08) !important;
+}
+
+.rounded {
+  border-radius: 12px !important;
+}
+
+
